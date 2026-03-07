@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShowVersions/ShowVersions.csproj" />
+  <Project Path="Versions/Versions.csproj" />
+</Solution>
